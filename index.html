@@ -1,74 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Gracelynn Bronson - Photography</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="utf-8">
+  <title>Sonder Studio — Honest, artful photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="Gracelynn Bronson - Photography Portpholio">
+  <meta name="author" content="Gracelynn Bronson">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gracelynn Bronson - Photography">
+  <meta property="og:description" content="Photography for the moments that make a life. Explore selected portrait, lifestyle, and travel stories.">
+  <meta property="og:url" content="https://example.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
-        <nav>
-            <a href="#">My Work</a>
-            <a href="#">Aproach</a>
-            <a href="#">Contact</a>
-        </nav>
-    </header>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="#top" aria-label="Sonder Studio home">Gracelynn<span>Bronson</span><i aria-hidden="true">.</i></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">My Work</a>
+        <a href="#about">Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-    <main>
+  <main id="main">
+    <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Portrait · Nature · Travel</p>
+        <h1 id="hero-title">The beauty of<br><em>being here.</em></h1>
+        <p class="hero-intro">Real pople, real moments, real art captured by Gracelynn Bronson.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">See my work</a> <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#contact">Plan a session <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-dot" aria-hidden="true"></span> Thoughtful imagery, made with feeling.</div>
+      </div>
 
-        <section class="hero">
-            <p>Portrait - Nature - Travel</p>
-            <h1>The beuty of the world.</h1>
-            <p>Real pople, real moments, real art captured by Gracelynn Bronson.</p>
-            <a href="#">See my work</a>
+      <div class="hero-art" data-reveal aria-label="A portrait and a sunlit landscape photograph">
+        <figure class="hero-photo hero-photo-main">
+          <img src="" alt="" fetchpriority="">
+          <figcaption>01 / The human story</figcaption>
+        </figure>
+        <figure class="hero-photo hero-photo-small">
+          <img src="" alt="" loading="">
+          <figcaption>02 / A sense of place</figcaption>
+        </figure>
+        <div class="round-stamp" aria-hidden="true"><span>MADE WITH</span><strong>♡</strong><span>INTENTION</span></div>
+      </div>
+      <a class="scroll-cue" href="#work"><span class="scroll-cue-line" aria-hidden="true"></span> Scroll to explore</a>
+    </section>
 
-            <!--Grid layout, photos on right, text on left-->
+    <section class="intro-band" aria-label="Studio philosophy">
+      <div class="section-wrap intro-band-inner" data-reveal>
+        <p class="eyebrow">A little less posing. A little more feeling.</p>
+        <p class="statement">The most meaningful photographs are rarely perfect. <em>They’re personal.</em></p>
+      </div>
+    </section>
 
-        </section>
+    <section class="work section-wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow">A few stories to start</p>
+          <h2 id="work-title">Selected <em>work.</em></h2>
+        </div>
+        <p class="section-heading-note">Different places, different people.<br>Always something real at the center.</p>
+      </div>
 
-        <section class="intro">
-            <p>A little less posing. A little more feeling.</p>
-            <p>The most meaningfull photographs are rarely perfect. They're personal.</p>
-        </section>
-
-        <section class="projects">
-            <!--portrait section-->
+      <div class="project-grid">
+        <article class="project project-tall" data-reveal>
+          <a class="project-image" href="#contact" aria-label="Ask about a portrait session">
             <img src="" alt="" loading="">
-            <h2>Portraits</h3>
+            <span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>01 / Portraits</span><span>Personal stories</span></div>
+          <h3>The art of <em>being you</em></h3>
+          <p>Unforced portraits that leave room for personality, quiet confidence, and all the little things that make you yourself.</p>
+        </article>
 
-            <!--Nature section-->
+        <article class="project project-offset" data-reveal>
+          <a class="project-image" href="#contact" aria-label="Ask about a lifestyle photography project">
             <img src="" alt="" loading="">
-            <h2>Nature</h2>
+            <span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>02 / Nature</span><span>Creative direction</span></div>
+          <h3>Life in <em>motion</em></h3>
+          <p>Expressive imagery that invokes woner and awe at our natural world. Brings the world to your screen.</p>
+        </article>
 
-            <!--Travel section-->
+        <article class="project project-wide" data-reveal>
+          <a class="project-image" href="#contact" aria-label="Ask about travel and place photography">
             <img src="" alt="" loading="">
-            <h2>Travel</h2>
-        </section>
+            <span class="image-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-meta"><span>03 / Travel </span><span>On the road</span></div>
+          <h3>Somewhere worth <em>remembering</em></h3>
+          <p>Atmospheric images that capture the character of a place, from the grand view to the small detail you almost missed.</p>
+        </article>
+      </div>
+      <p class="work-footnote">A selection of my work.</p>
+    </section>
 
-        <section class="about">
-            <h3>Good Work starts with Strong foundations.</h3>
+    <section class="about section-wrap" id="about" aria-labelledby="about-title">
+      <div class="about-title" data-reveal>
+        <p class="eyebrow">A considered way of seeing</p>
+        <h2 id="about-title">Good work starts<br>with <em>strong foundations.</em></h2>
+        <p class="about-intro">The best images happen when they capture the experience, not just the event. Here’s what that looks like.</p>
+      </div>
+      <div class="approach-list">
+        <article class="approach-item" data-reveal>
+          <span class="approach-number">01</span>
+          <div><h3>Get to know the story</h3><p>We begin with a conversation about who you are and what you’re looking for.</p></div>
+          <span class="approach-mark" aria-hidden="true">↗</span>
+        </article>
+        <article class="approach-item" data-reveal>
+          <span class="approach-number">02</span>
+          <div><h3>Make space for the real</h3><p>Being comfortable with each other will allow me to capture the real moments.</p></div>
+          <span class="approach-mark" aria-hidden="true">↗</span>
+        </article>
+        <article class="approach-item" data-reveal>
+          <span class="approach-number">03</span>
+          <div><h3>Keep what feels true</h3><p>Every image is carefully selected and finished to tell the best story of you.</p></div>
+          <span class="approach-mark" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
 
-            <p>Get to know the story</p>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-photo" role="img" aria-label="A quiet coastal horizon in soft evening light"></div>
+      <div class="contact-inner section-wrap" data-reveal>
+        <p class="eyebrow">Have a story in mind?</p>
+        <h2 id="contact-title">Let’s make<br><em>something lasting.</em></h2>
+        <p>Tell us a little about what you’re imagining. We’ll take it from there.</p>
+        <a class="button button-light" href="mailto:hello@sonderstudio.example?subject=Photography%20inquiry">Start a conversation <span aria-hidden="true">↗</span></a>
+        <span class="contact-note">Portraits · Wildlife · Places · Personal projects</span>
+      </div>
+    </section>
+  </main>
 
-            <p>Make space for the real</p>
-
-            <p>Keeo what feels true</p>
-        </section>
-
-        <section class="contact">
-            <p>Lets make somethign lasting</p>
-            <a href="@email">Start a conversation</a>
-        </section> 
-    </main>
-
-    <footer>
-        <a href="#">Gracelynn Bronson</a>
-        <a href="@email">Email</a>
-        <p>Coding assisted by ChatGPT</p>
-    </footer>
-    
+  <footer class="site-footer">
+    <div class="section-wrap footer-top">
+      <a class="wordmark wordmark-footer" href="#top">Gracelynn<span>Bronson</span><i aria-hidden="true">.</i></a>
+      <div class="footer-links">
+        <a href="mailto:hello@sonderstudio.example">Email</a>
+        <a href="#top">Back to top ↑</a></div>
+    </div>
+    <div class="section-wrap footer-bottom"><span>©<span id="year">2026</span>Gracelynn Bronson</span><span>Coding assisted by ChatGPT.</span><span>Images by Gracelynn Bronson</span></div>
+  </footer>
 </body>
 </html>
